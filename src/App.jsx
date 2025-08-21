@@ -13,31 +13,31 @@ function App() {
     if (page < totalPages) setPage(page + 1);
   };
   const goHome = () => {
-    setPage(1); // 👈 this makes "Home" go to Page 1
+    setPage(1); 
   };
   const CreateAccount = () => {
-    setPage(3); // 👈 this makes "Home" go to Page 1
+    setPage(3); 
   };
   const SignIn = () => {
-    setPage(2); // 👈 this makes "Home" go to Page 1
+    setPage(2); 
   };
 
   return (
     <div className="min-h-screen flex flex-col items-center justify-center bg-white gap-6">
-      {/* Card */}
+    
       <div className="w-[370px] min-h-[80vh] bg-gray-50 shadow-md rounded-lg p-6 flex flex-col justify-start">
         
-        {/* Page 1 - Welcome */}
+       
   {page === 1 && (
   <div className="relative flex flex-col justify-between h-full">
-    {/* Top circle */}
+
     <div className="flex justify-center mt-8">
       <div className="w-7 h-7 flex items-center justify-center rounded-full bg-yellow-500 hover:bg-blue-500 text-white text-xs font-semibold cursor-pointer">
         1
       </div>
     </div>
 
-    {/* Bottom Section */}
+
     <div className=" flex flex-col items-start justify-end text-center h-[70vh] ">
       <h1 className="text-3xl font-bold text-gray-900 mb-2">
         Welcome to PopX
@@ -58,7 +58,6 @@ function App() {
   </div>
 )}
 
-        {/* Page 2 - Signin */}
         {page === 2 && (
           <div className="text-left">
             <h1 className="text-2xl font-bold text-gray-900 mb-2">
@@ -102,7 +101,7 @@ function App() {
           </div>
         )}
 
-        {/* Page 3 - Create Account */}
+ 
         {page === 3 && (
           <div className="text-left">
             <h1  className=" text-2xl font-bold text-gray-900 mb-6">
@@ -165,7 +164,6 @@ function App() {
                 />
               </div>
 
-              {/* Radio Buttons */}
               <div>
                 <p className="text-sm font-semibold text-gray-700 mb-2">
                   Are you an Agency? <span className="text-red-500">*</span>
@@ -192,7 +190,7 @@ function App() {
           </div>
         )}
 
-        {/* Page 4 - Account Settings */}
+        
         {page === 4 && (
           <div className="text-left">
             <h1 className="text-xl font-bold text-gray-900 mb-6">
@@ -243,9 +241,9 @@ function App() {
       </div>
       
 
-      {/* Bottom Navigation outside card */}
+     
       <div className="flex items-center justify-center gap-6 pt-4  w-[370px]">
-        {/* Home Button */}
+      
         <button onClick={goHome} className="text-gray-500 hover:text-gray-700 cursor-pointer">
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -257,7 +255,7 @@ function App() {
           </svg>
         </button>
 
-        {/* Left Arrow */}
+   
         <button
           onClick={goPrev}
           className="text-gray-500 hover:text-gray-700 disabled:opacity-40 cursor-pointer"
@@ -275,12 +273,12 @@ function App() {
           </svg>
         </button>
 
-        {/* Page Indicator */}
+      
         <span className="text-sm text-gray-600">
           {page} of {totalPages}
         </span>
 
-        {/* Right Arrow */}
+  
         <button
           onClick={goNext}
           className="text-gray-500 hover:text-gray-700 disabled:opacity-40 cursor-pointer"
