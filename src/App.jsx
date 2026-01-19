@@ -192,27 +192,33 @@ function App() {
 
         
         {page === 4 && (
-          <div className="text-left">
-            <h1 className="text-xl font-bold text-gray-900 mb-6">
+          <div className="flex flex-col h-full">
+            <h1 className="text-2xl font-bold text-gray-900 mb-8">
               Account Settings
             </h1>
 
-            <div className="bg-gray-100 p-4 rounded-md flex items-center gap-4 mb-4">
-              <img
-                src="https://media.licdn.com/dms/image/v2/D5603AQGZ-WDe0XeOOA/profile-displayphoto-scale_200_200/B56Zft88GcHcAc-/0/1752043865739?e=2147483647&v=beta&t=CXSLba-0pMWfLQWGKwkZKyBppZmzgniiRbc_Iy1z8TQ"
-                alt="profile"
-                className="w-16 h-16 rounded-full"
-              />
-              <div>
-                <p className="font-bold text-gray-800">Sayan Mondal</p>
-                <p className="text-gray-600 text-sm">sayandevelops@gmail.com</p>
+            <div className="flex items-start gap-4 mb-6">
+              <div className="relative flex-shrink-0">
+                <img
+                  src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23E5E7EB'/%3E%3Ccircle cx='50' cy='35' r='15' fill='%23999'/%3E%3Cellipse cx='50' cy='75' rx='25' ry='20' fill='%23999'/%3E%3C/svg%3E"
+                  alt="profile"
+                  className="w-16 h-16 rounded-full object-cover"
+                />
+                <div className="absolute -bottom-1 -right-1 w-5 h-5 bg-blue-500 rounded-full border-2 border-white flex items-center justify-center">
+                  <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                  </svg>
+                </div>
+              </div>
+              
+              <div className="flex-1">
+                <h2 className="text-base font-semibold text-gray-900">Vaibhav Shukla</h2>
+                <p className="text-gray-600 text-sm mt-0.5">imvaibhavshukla100@gmail.com</p>
               </div>
             </div>
 
-            <p className="text-gray-600 text-sm leading-relaxed">
-              Lorem Ipsum Dolor Sit Amet, Consetetur Sadipscing Elitr, Sed Diam
-              Nonumy Eirmod Tempor Invidunt Ut Labore Et Dolore Magna Aliquyam
-              Erat, Sed Diam
+            <p className="text-gray-600 text-sm leading-6">
+              Lorem Ipsum Dolor Sit Amet, Consetetur Sadipscing Elitr, Sed Diam Nonumy Eirmod Tempor Invidunt Ut Labore Et Dolore Magna Aliquyam Erat, Sed Diam
             </p>
           </div>
         )}
